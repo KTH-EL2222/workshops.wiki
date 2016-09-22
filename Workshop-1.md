@@ -158,6 +158,11 @@ By using above code as starting point make a function that calculates angular ve
 
 Verify that the estimation of angular speed is correct by mnaually measuring the angular velocity of the motor. To make sure that motor speed is constant you can plot the estimated angular velocity on the [Serial Plotter](https://www.youtube.com/watch?v=f7SAO2FCxdg).
 
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 ------------------------------
 #### Final Task
 1. Assemble robot
