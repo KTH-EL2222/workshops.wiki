@@ -22,7 +22,7 @@ In this assignment we will make an LED blink. Put the components as shown in the
 
 
 
-<img src="https://github.com/KTH-EL2222/workshops/blob/master/workshop1/led-diagram-arduino.jpg" alt="schematics" style="width: 300px;"/>
+<img src="https://github.com/KTH-EL2222/workshops/blob/master/workshop1/led-diagram-arduino.jpg" alt="schematics" style="width: 100px"/>
 
 
 ## Pulse-width modulation (PWM)
