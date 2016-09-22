@@ -156,10 +156,7 @@ void encoder_counter() {
 #### Task
 By using above code as starting point make a function that calculates angular velocity of the wheel in rotations per second (rps). Furthermore it is possible to double the resolution of the encoder by configuring the interrupt to trigger on CHANGE (i.e, on both falling and rising edge). 
 
-Verify that the estimation of angular speed is correct by mnaually measuring the angular velocity of the motor. To make sure that motor speed is constant you can plot the estimated angular velocity on the 
-
-[![Serial Plotter](https://rheingoldheavy.com/wp-content/uploads/2015/11/arduino_serial_plotter_sin_wave.png)](https://www.youtube-nocookie.com/embed/f7SAO2FCxdg?rel=0).
-
+Verify that the estimation of angular speed is correct by mnaually measuring the angular velocity of the motor. To make sure that motor speed is constant you can plot the estimated angular velocity on the [Serial Plotter](https://youtu.be/f7SAO2FCxdg).
 
 ------------------------------
 #### Final Task
