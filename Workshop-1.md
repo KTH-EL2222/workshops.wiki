@@ -20,7 +20,9 @@ For this lab you will need following equipment:
 ## Assignment 0: Getting started with Arduino
 In this assignment we will make an LED blink. Put the components as shown in the figure below, and follow this [quick start guide](https://www.arduino.cc/en/Guide/ArduinoUno).
 
-<img src="workshops/workshop1/led-diagram-arduino.jpg" alt="schematics" style="width: 300px;"/>
+
+
+<img src="https://github.com/KTH-EL2222/workshops/blob/master/workshop1/led-diagram-arduino.jpg" alt="schematics" style="width: 300px;"/>
 
 
 ## Pulse-width modulation (PWM)
