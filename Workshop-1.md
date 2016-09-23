@@ -3,7 +3,7 @@
 * PWM = Pulse-width modulation
 
 ## Objective
-In this lab you will be familirized with the hardware and tecniques that is going to be used to control robots motion. You will learn how to power up motors and read encoder signal within an arduino.
+In this lab you will be familiarized with the hardware and techniques that are going to be used to control robots motion. You will learn how to power up motors and read encoder signal within an Arduino.
 
 For this lab you will need following equipment:
 * [Arduino UNO](https://www.arduino.cc/en/Main/ArduinoBoardUno)
@@ -173,6 +173,14 @@ Verify that the estimation of angular speed is correct by mnaually measuring the
     ![](https://github.com/KTH-EL2222/workshops/blob/master/workshop1/breadbord_schematics.png)
 2. Make both motors rotate
 3. Read encoders for both motors
-4. Move the robot with certain velocity, say 0.2m/s by implementing PID control.
-5. Move Robot in a circle of 1m diameter, apply PID to control speeds of both wheels to achieve this. 
+4. Code skeleton for implementing PID is available [here](https://github.com/KTH-EL2222/code). Further details of code are    
+   in comments and Readme of the repository. 
+5. Move the robot with certain velocity, say 0.2m/s by implementing PID control.
+6. Move Robot in a circle of 1m diameter, apply PID to control speeds of both wheels to achieve this. 
+
+#### Workshop 2 Introduction
+## Objective
+The objective of this workshop is to get familiarized with basic image processing and high-level logic control. 
+##Tentative Task
+Each team will receive Raspberry Pi and Pi Camera, teams will work on basic image processing to detect a colored object and move towards it or follow a line. Teams are expected to perform high-level tasks like image processing and decision making on Raspberry Pi and low level(Motor Control) etc on Arduino. Complete details of the task will be provided during Workshop 2. 
  
