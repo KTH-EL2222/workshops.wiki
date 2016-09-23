@@ -173,4 +173,6 @@ Verify that the estimation of angular speed is correct by mnaually measuring the
     ![](https://github.com/KTH-EL2222/workshops/blob/master/workshop1/breadbord_schematics.png)
 2. Make both motors rotate
 3. Read encoders for both motors
-4. Move the robot with certain velocity, say 0.2m/s by implementing PID control. 
+4. Move the robot with certain velocity, say 0.2m/s by implementing PID control.
+5. Move Robot in a circle of 1m diameter, apply PID to control speeds of both wheels to achieve this. 
+ 
